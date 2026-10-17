@@ -110,10 +110,3 @@ applications, AI integrations, and reliable engineering workflows.
   <img src="https://img.shields.io/badge/Prompt_Engineering-9333EA?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude_Code-D97706?style=for-the-badge&logoColor=white" />
 </p>
-
----
-
-## Currently learning
-
-German, advanced system design, and new ways to improve software development
-through AI-assisted engineering workflows.
