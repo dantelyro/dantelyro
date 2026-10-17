@@ -37,7 +37,7 @@ applications, AI integrations, and reliable engineering workflows.
 
 ---
 
-## Impact
+## Highlights
 
 - Founding engineer with startup experience, taking products from early-stage ideas to reliable production systems
 - Owned technical decisions across coding standards, engineering best practices, architecture, system design, technical planning, and deployment
