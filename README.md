@@ -53,60 +53,55 @@ applications, AI integrations, and reliable engineering workflows.
 
 ## Technology
 
-### Languages & Backend
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-111111?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST_APIs-7F00FF?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/ETL-FF6F00?style=for-the-badge&logoColor=white" />
+<p align="center">
+  <b>Languages &amp; Backend</b><br/>
+  <img src="https://img.shields.io/badge/TypeScript-2B2438?style=flat&logo=typescript&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/Python-2B2438?style=flat&logo=python&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/Node.js-2B2438?style=flat&logo=node.js&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/NestJS-2B2438?style=flat&logo=nestjs&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/Express.js-2B2438?style=flat&logo=express&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/REST%20APIs-2B2438?style=flat&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/ETL-2B2438?style=flat&logoColor=C4B5FD" />
 </p>
 
-### Databases & Data
-
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Drizzle_CRM-0F172A?style=for-the-badge&logo=drizzle&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeORM-E83524?style=for-the-badge&logoColor=white" />
+<p align="center">
+  <b>Databases &amp; Data</b><br/>
+  <img src="https://img.shields.io/badge/PostgreSQL-2B2438?style=flat&logo=postgresql&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/MySQL-2B2438?style=flat&logo=mysql&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/SQL%20Server-2B2438?style=flat&logo=microsoftsqlserver&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/MongoDB-2B2438?style=flat&logo=mongodb&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/Firebase-2B2438?style=flat&logo=firebase&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/Prisma-2B2438?style=flat&logo=prisma&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/Drizzle%20ORM-2B2438?style=flat&logo=drizzle&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/TypeORM-2B2438?style=flat&logoColor=C4B5FD" />
 </p>
 
-### Frontend
-
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vue.js-42B883?style=for-the-badge&logo=vuedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Quasar-1976D2?style=for-the-badge&logo=quasar&logoColor=white" />
+<p align="center">
+  <b>Frontend</b><br/>
+  <img src="https://img.shields.io/badge/React-2B2438?style=flat&logo=react&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/Next.js-2B2438?style=flat&logo=next.js&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/Vue.js-2B2438?style=flat&logo=vuedotjs&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/Quasar-2B2438?style=flat&logo=quasar&logoColor=C4B5FD" />
 </p>
 
-### Infrastructure & Engineering
-
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/VPS-7F00FF?style=for-the-badge&logo=serverfault&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitLab_CI/CD-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dokku-000000?style=for-the-badge&logo=dokku&logoColor=white" />
-  <img src="https://img.shields.io/badge/Shell_Scripting-121011?style=for-the-badge&logo=gnubash&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" />
+<p align="center">
+  <b>Infrastructure &amp; Engineering</b><br/>
+  <img src="https://img.shields.io/badge/Linux-2B2438?style=flat&logo=linux&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/VPS-2B2438?style=flat&logo=serverfault&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/Docker-2B2438?style=flat&logo=docker&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/GitLab%20CI%2FCD-2B2438?style=flat&logo=gitlab&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/Dokku-2B2438?style=flat&logo=dokku&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/Shell%20Scripting-2B2438?style=flat&logo=gnubash&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/Git-2B2438?style=flat&logo=git&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/Jest-2B2438?style=flat&logo=jest&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/Vitest-2B2438?style=flat&logo=vitest&logoColor=C4B5FD" />
 </p>
 
-### AI & Developer Tools
-
-<p>
-  <img src="https://img.shields.io/badge/MCP_Servers-7F00FF?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/LLM_Integrations-E100FF?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Structured_Outputs-5B21B6?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prompt_Engineering-9333EA?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude_Code-D97706?style=for-the-badge&logoColor=white" />
+<p align="center">
+  <b>AI &amp; Developer Tools</b><br/>
+  <img src="https://img.shields.io/badge/MCP%20Servers-2B2438?style=flat&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/LLM%20Integrations-2B2438?style=flat&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/Structured%20Outputs-2B2438?style=flat&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-2B2438?style=flat&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/Claude%20Code-2B2438?style=flat&logoColor=C4B5FD" />
 </p>
